@@ -1,6 +1,6 @@
 # dependencies
 
-Following dependencies are required:
+The following dependencies are required:
 
 - Vue@3
 - Vuetify@3
